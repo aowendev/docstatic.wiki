@@ -1,0 +1,2 @@
+Docs-as-code is great for developers, but it's often a miserable experience for technical writers. Component Content Management Systems (CCMSs) are great for writers, but the online help they produce often provides sub-par experiences for users. What if there was a better way? If you need to support printed documents, then you should absolutely stick with traditional publishing tools. But if your only output is online help, then tinasaurus-openapi is for you.
+
